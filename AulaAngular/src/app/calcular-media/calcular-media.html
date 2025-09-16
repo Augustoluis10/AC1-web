@@ -1,0 +1,45 @@
+<div class="row md-3">
+    <div class="col md-12">
+        <div class="row">
+            <div class="col md-12">
+                <p>AC1</p>
+                <input [(ngModel)]='ac1' class="form-control" type="number">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <p>AC2</p>
+                <input [(ngModel)]='ac2' class="form-control" type="number">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <p>AG</p>
+                <input [(ngModel)]='ag' class="form-control" type="number">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <p>AF</p>
+                <input [(ngModel)]='af' class="form-control" type="number">
+            </div>
+        </div>
+        <div class="row mt-3">
+            <div class="col md-3">
+                <button (click)="calcularMedia()" class="w-100 btn btn-primary">Calcular média</button>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col mt-3">
+                <p>Resultado</p>
+                <input [(ngModel)]="media" class="form-control" type="text">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col mt-3">
+                <p>Situação do aluno:</p>
+                <p [innerHTML]="situacao"></p>
+            </div>
+        </div>
+    </div>
+</div>
